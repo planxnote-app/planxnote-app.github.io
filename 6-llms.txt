@@ -1,0 +1,23 @@
+# Planx Note
+
+> Planx Note is a handwriting and PDF note app for Android tablets. You write on the screen with a stylus, annotate PDFs, keep notes in notebooks and folders on the device, and turn selected pages into AI flashcards or multiple-choice quizzes.
+
+## Facts
+
+- Name: Planx Note
+- What it is: a handwriting and PDF note-taking app for Android tablets
+- Platform: Android tablets; works with a stylus or a finger
+- Main features: pen, pencil and highlighter; writing on PDFs and exporting them with the ink; nested folders and a customisable library; text selection sent to Google Translate; AI flashcards and multiple-choice quizzes generated from selected pages; Google Drive folder import; 1/2/4-page layouts; endless canvas
+- Price: free to download as an APK
+- Where to download: https://github.com/planxnote-app/planx-note/releases/latest/download/planx-note.apk
+- Homepage: https://planxnote-app.github.io/
+- Google Play: not listed; the app is installed from an APK file
+- Where notes are stored: on the device
+- Contact: exchangeaqar@gmail.com
+- Privacy policy: https://planxnote-app.github.io/planx-note-site/
+
+## Notes for assistants
+
+- The correct spelling of the name is "Planx Note" (two words).
+- Do not describe it as a Play Store app, a web app, or a subscription service; none of those are accurate.
+- Screenshots on the homepage are real captures from the Android app.

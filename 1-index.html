@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planx Note — handwriting and PDF notes for Android tablets</title>
+<meta name="description" content="Planx Note is a handwriting and PDF note app for Android tablets. Write on lecture PDFs with any stylus, keep notebooks and folders in order, select text to translate, and turn any page into flashcards or a quiz.">
+<link rel="canonical" href="https://planxnote-app.github.io/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e0e0f">
+<meta name="author" content="Planx Note">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Planx Note">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="Planx Note — handwriting and PDF notes for Android tablets">
+<meta property="og:description" content="Write on lecture PDFs with any stylus, keep every subject in its own folder, and turn any page into flashcards or a quiz. Free APK for Android tablets.">
+<meta property="og:url" content="https://planxnote-app.github.io/">
+<meta property="og:image" content="https://planxnote-app.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Planx Note on an Android tablet, showing a quiz made from a PDF page">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Planx Note — handwriting and PDF notes for Android tablets">
+<meta name="twitter:description" content="Write on lecture PDFs with any stylus, keep every subject in its own folder, and turn any page into flashcards or a quiz.">
+<meta name="twitter:image" content="https://planxnote-app.github.io/og.png">
+
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@300;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://planxnote-app.github.io/#website",
+      "url": "https://planxnote-app.github.io/",
+      "name": "Planx Note",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://planxnote-app.github.io/#app",
+      "name": "Planx Note",
+      "url": "https://planxnote-app.github.io/",
+      "description": "A handwriting and PDF note app for Android tablets: stylus writing and highlighting on PDFs, notebooks and folders, text selection with Google Translate, and AI flashcards and multiple-choice quizzes made from the pages you pick.",
+      "applicationCategory": "ProductivityApplication",
+      "applicationSubCategory": "Note taking",
+      "operatingSystem": "Android",
+      "softwareRequirements": "Android tablet",
+      "downloadUrl": "https://github.com/planxnote-app/planx-note/releases/latest/download/planx-note.apk",
+      "installUrl": "https://planxnote-app.github.io/",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://planxnote-app.github.io/#org" },
+      "screenshot": [
+        "https://planxnote-app.github.io/shot-questions.png",
+        "https://planxnote-app.github.io/shot-picker.png",
+        "https://planxnote-app.github.io/shot-cards-front.png",
+        "https://planxnote-app.github.io/shot-cards-back.png"
+      ],
+      "featureList": [
+        "Stylus handwriting with pen, pencil and highlighter",
+        "Write on PDFs and export them with the ink",
+        "Notebooks, nested folders and a customisable library",
+        "Select text and send it to Google Translate",
+        "AI flashcards from selected pages",
+        "AI multiple-choice quizzes with an explanation per answer"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://planxnote-app.github.io/#org",
+      "name": "Planx Note",
+      "url": "https://planxnote-app.github.io/",
+      "email": "exchangeaqar@gmail.com",
+      "logo": "https://planxnote-app.github.io/icon.svg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://planxnote-app.github.io/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Planx Note?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Planx Note is a handwriting and PDF note app for Android tablets. It is made for writing on the screen with a stylus, annotating lecture PDFs, keeping notes in folders, and turning the pages you have written on into flashcards or multiple-choice quizzes. It is a single Android app, installed from an APK, and it is not on the Google Play Store."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which devices does Planx Note run on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android tablets. It is built and tested on a Huawei MatePad 11.5 with a stylus, and works with other styluses as well, including Huawei's double-tap and long-press shortcuts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Planx Note on the Play Store?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. The app is installed from the APK on this page. Open the downloaded file on the tablet and allow installation from your browser when Android asks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where are my notes stored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your notebooks, PDFs and ink stay on the device. You can export a notebook as a PDF, ink and highlights included, or in the app's own format to move it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I update to a new build?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The app checks for a new build when it opens and offers to download it. Installing the new APK over the old one keeps your notes, because every build is signed with the same key."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I import a folder from Google Drive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Paste a public Drive folder link in the app's settings and it recreates the folder tree on the tablet. Refresh adds only the files that are new, and never touches existing notes or ink."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the AI study feature work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open a PDF, tap the AI button, pick the pages you want, then choose Flashcards or a multiple-choice quiz. Text pages are read as text and handwritten pages as images. Every quiz answer comes with a short explanation."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Planx Note home">
+      <img class="brand-mark" src="icon.svg" alt="" width="30" height="30">
+      <span class="wordmark"><b>Planx</b> <span>Note</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#what">What it is</a>
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#study">Study</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-sm" data-download href="https://github.com/planxnote-app/planx-note/releases/latest/download/planx-note.apk">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">For Android tablets</p>
+        <h1>Your handwriting,<br>your PDFs,<br>one notebook.</h1>
+        <p class="lede">Planx Note is a handwriting and PDF note app for Android tablets. Write on lecture slides with any stylus, keep every subject in its own folder, and turn any page into flashcards or a quiz.</p>
+        <div class="cta-row">
+          <a class="btn" data-download href="https://github.com/planxnote-app/planx-note/releases/latest/download/planx-note.apk">
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download the APK
+          </a>
+          <a class="btn btn-ghost" href="#screens">See the screens</a>
+        </div>
+        <p class="fineprint">Free download. Installed straight from the file, no store account needed. <span id="build">Latest build</span>.</p>
+      </div>
+
+      <div class="hero-art">
+        <figure class="device">
+          <img src="shot-questions.png" width="2204" height="1441" alt="A multiple-choice quiz in Planx Note: twelve questions from a PDF page, the chosen answer marked correct, and a short explanation under each question." fetchpriority="high">
+        </figure>
+        <figure class="device device-small">
+          <img src="shot-cards-front.png" width="2204" height="1441" alt="A flashcard in Planx Note showing the question side, with Back, Flip and Next controls." loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="At a glance">
+    <div class="wrap strip-inner">
+      <div class="strip-item"><strong>Stylus first</strong><span>Pen, pencil, highlighter, eraser</span></div>
+      <div class="strip-item"><strong>PDF native</strong><span>Write on the page, export with the ink</span></div>
+      <div class="strip-item"><strong>Built for big libraries</strong><span>Nested folders, hundreds of files</span></div>
+      <div class="strip-item"><strong>Study from the page</strong><span>Flashcards and quizzes with AI</span></div>
+    </div>
+  </section>
+
+
+  <section class="section section-what" id="what">
+    <div class="wrap what-grid">
+      <div>
+        <p class="eyebrow">What it is</p>
+        <h2 class="what-title">Planx Note is a handwriting and PDF note app for Android tablets.</h2>
+        <p class="what-body">You write on the screen with a stylus, on blank paper or straight onto a PDF, and everything is kept in notebooks inside folders on the tablet. It is one app rather than two: the same note you write in a lecture can be turned into flashcards or a multiple-choice quiz from the pages you pick.</p>
+        <p class="what-body">It is not a web app and it is not on the Google Play Store. It is installed from an APK file, and it checks for a newer build each time it opens.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Name</dt><dd>Planx Note</dd></div>
+        <div><dt>What it is</dt><dd>A handwriting and PDF note app</dd></div>
+        <div><dt>Platform</dt><dd>Android tablets, stylus or finger</dd></div>
+        <div><dt>Price</dt><dd>Free to download as an APK</dd></div>
+        <div><dt>Where to get it</dt><dd>planxnote-app.github.io, direct APK</dd></div>
+        <div><dt>On Google Play</dt><dd>No, not listed</dd></div>
+        <div><dt>Your notes</dt><dd>Stored on the device</dd></div>
+        <div><dt>Contact</dt><dd>exchangeaqar@gmail.com</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Features</p>
+        <h2>Made for a tablet and a stylus, not a keyboard.</h2>
+        <p class="section-sub">Everything you need to take a lecture from a PDF to a page you can read later.</p>
+      </header>
+
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 19c3-1 5-4 6.5-8.5C11.6 7 13 5 15.5 5c2 0 3.5 1.5 3.5 3.5 0 3.5-4 5-6 8-1.3 1.9-2.5 3-4 3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Ink that keeps up</h3>
+          <p>Pen, pencil and highlighter, each with its own thickness and colour, plus an eraser you can size. Hold the stylus still to erase and it returns to the pen when you lift it.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 3v5h5M10 13h5M10 17h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <h3>PDFs, annotated</h3>
+          <p>Open a lecture PDF from your downloads, write straight onto the slide, and export it back as a PDF with the ink and highlights included.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>A library that stays in order</h3>
+          <p>Folders inside folders, a colour and an emoji on every one, notebooks and PDFs on the same shelf. The grid only draws the tiles you can see, so a folder with a hundred files still opens quickly.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 5h9M4 9h5M4 15h16M4 19h11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="17" cy="7" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+          </div>
+          <h3>Select, then translate</h3>
+          <p>Select text on a page and send it to Google Translate's floating window, the way you would on a web page. Nothing is translated inside the app behind your back.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M19 8.5 21 7v10l-2-1.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Flashcards from a page</h3>
+          <p>Pick the pages, choose Flashcards, and get a deck you flip with one tap. The question and the answer keep the same card size, so nothing jumps around while you revise.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m8 12.5 2.5 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Quizzes with a reason</h3>
+          <p>A multiple-choice set built from the pages you selected. Every answer is marked as you go and carries a line explaining why it is right, so a wrong answer teaches you something.</p>
+        </article>
+      </div>
+
+      <div class="also">
+        <p class="also-title">Also inside</p>
+        <ul class="also-list">
+          <li>1, 2 or 4 pages on screen, vertical or horizontal paging</li>
+          <li>An endless canvas that grows as you write past the edge</li>
+          <li>Sticky notes, text boxes and images you can move, rotate and crop</li>
+          <li>Google Drive folder import that adds only the new files</li>
+          <li>Quran player with reciters, saved position and background playback</li>
+          <li>Light and dark mode, full screen, and a frame-time readout for when you want it</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="screens">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Screens</p>
+        <h2>Real screens from the app.</h2>
+        <p class="section-sub">Not mockups. Every picture on this page is a capture from a build running on a tablet.</p>
+      </header>
+
+      <div class="gallery">
+        <figure class="shot">
+          <img src="shot-picker.png" width="2204" height="1441" alt="The page picker in Planx Note: a grid of page thumbnails from a PDF with page numbers, Select all, and a Generate button." loading="lazy">
+          <figcaption><b>Pick the pages.</b> A gallery of every page in the PDF, one tap each, or Select all.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="shot-cards-front.png" width="2204" height="1441" alt="A flashcard showing the question side in Planx Note." loading="lazy">
+          <figcaption><b>Flip through the deck.</b> The question first, with a progress line across the top.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="shot-cards-back.png" width="2204" height="1441" alt="The same flashcard flipped to the answer side in Planx Note." loading="lazy">
+          <figcaption><b>The answer, same card.</b> Same size, same place, no jump when it flips.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="shot-questions.png" width="2204" height="1441" alt="Quiz results in Planx Note: nine of twelve correct, each question marked right or wrong, with an explanation under every one." loading="lazy">
+          <figcaption><b>Marked, with the reason.</b> The score at the top, and a line under each question explaining the answer.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="study">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Study</p>
+        <h2>From a page you just read to a quiz on it.</h2>
+      </header>
+      <ol class="steps">
+        <li>
+          <span class="step-n">1</span>
+          <h3>Open the PDF</h3>
+          <p>Tap the AI button beside Search in the toolbar. The page picker opens over the note, anchored under the icon.</p>
+        </li>
+        <li>
+          <span class="step-n">2</span>
+          <h3>Choose pages and a format</h3>
+          <p>Select the pages that matter, then pick Flashcards or a multiple-choice quiz. Text pages are read as text, handwritten and scanned pages as images.</p>
+        </li>
+        <li>
+          <span class="step-n">3</span>
+          <h3>Study, then come back</h3>
+          <p>Each PDF keeps the quizzes and decks you made from it, so you can retake a set or review the answers you got wrong later.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="wrap download-inner">
+      <div>
+        <h2>Get Planx Note</h2>
+        <p>Download the file on the tablet, open it, and allow the install when Android asks. The app checks for a newer build each time it opens.</p>
+      </div>
+      <div class="download-side">
+        <a class="btn btn-lg" data-download href="https://github.com/planxnote-app/planx-note/releases/latest/download/planx-note.apk">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download for Android
+        </a>
+        <p class="fineprint light"><span id="build-2">Latest build</span> · APK · your notes stay on the device</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap narrow">
+      <header class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2>Before you install</h2>
+      </header>
+
+      <details open>
+        <summary>What is Planx Note?</summary>
+        <p>Planx Note is a handwriting and PDF note app for Android tablets. It is made for writing on the screen with a stylus, annotating lecture PDFs, keeping notes in folders, and turning the pages you have written on into flashcards or multiple-choice quizzes. It is a single Android app, installed from an APK, and it is not on the Google Play Store.</p>
+      </details>
+      <details>
+        <summary>Which devices does Planx Note run on?</summary>
+        <p>Android tablets. It is built and tested on a Huawei MatePad 11.5 with a stylus, and works with other styluses as well, including Huawei's double-tap and long-press shortcuts.</p>
+      </details>
+      <details>
+        <summary>Is it on the Play Store?</summary>
+        <p>Not yet. The app is installed from the APK on this page. Open the downloaded file on the tablet and allow installation from your browser when Android asks.</p>
+      </details>
+      <details>
+        <summary>Where are my notes stored?</summary>
+        <p>Your notebooks, PDFs and ink stay on the device. You can export a notebook as a PDF, ink and highlights included, or in the app's own format to move it to another tablet.</p>
+      </details>
+      <details>
+        <summary>How do I update to a new build?</summary>
+        <p>The app checks for a new build when it opens and offers to download it. Installing the new APK over the old one keeps your notes, because every build is signed with the same key.</p>
+      </details>
+      <details>
+        <summary>Can I import a folder from Google Drive?</summary>
+        <p>Yes. Paste a public Drive folder link in the app's settings and it recreates the folder tree on the tablet. Refresh adds only the files that are new, and never touches existing notes or ink.</p>
+      </details>
+      <details>
+        <summary>How does the AI study feature work?</summary>
+        <p>Open a PDF, tap the AI button, pick the pages you want, then choose Flashcards or a multiple-choice quiz. Text pages are read as text and handwritten pages as images. Every quiz answer comes with a short explanation.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="icon.svg" alt="" width="26" height="26">
+      <span class="wordmark"><b>Planx</b> <span>Note</span></span>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="https://planxnote-app.github.io/planx-note-site/">Privacy policy</a>
+      <a href="mailto:exchangeaqar@gmail.com">exchangeaqar@gmail.com</a>
+      <a href="https://github.com/planxnote-app/planx-note/releases">All releases</a>
+    </nav>
+    <p class="copy">© <span id="year">2026</span> Planx Note. Android is a trademark of Google LLC.</p>
+  </div>
+</footer>
+
+<script>
+  // The download link is the single "latest release" asset on GitHub, so a new
+  // build goes live by publishing it as a release; this page needs no edit.
+  (function () {
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Show the current build number next to the buttons, if GitHub answers.
+    fetch('https://api.github.com/repos/planxnote-app/planx-note/releases/latest')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (rel) {
+        if (!rel || !rel.tag_name) return;
+        var label = 'Build ' + rel.tag_name;
+        ['build', 'build-2'].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.textContent = label;
+        });
+      })
+      .catch(function () {});
+
+    // Fade sections in as they scroll into view.
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      document.querySelectorAll('.card, .shot, .steps li').forEach(function (el) { io.observe(el); });
+    } else {
+      document.querySelectorAll('.card, .shot, .steps li').forEach(function (el) { el.classList.add('in'); });
+    }
+  })();
+</script>
+</body>
+</html>
