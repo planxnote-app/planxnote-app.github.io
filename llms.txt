@@ -1,20 +1,35 @@
 # Planx Note
 
-> Planx Note is a handwriting and PDF note app for Android tablets. You write on the screen with a stylus, annotate PDFs, keep notes in notebooks and folders on the device, and turn selected pages into AI flashcards or multiple-choice quizzes.
+> Planx Note (بلانكس نوت) is a note-taking app for Android tablets. You write by hand on the screen, annotate lecture PDFs, keep subjects in folders on the device, and turn the pages you choose into flashcards or a multiple-choice quiz.
 
 ## Facts
 
 - Name: Planx Note
-- What it is: a handwriting and PDF note-taking app for Android tablets
-- Platform: Android tablets; works with a stylus or a finger
-- Main features: pen, pencil and highlighter; writing on PDFs and exporting them with the ink; nested folders and a customisable library; text selection sent to Google Translate; AI flashcards and multiple-choice quizzes generated from selected pages; Google Drive folder import; 1/2/4-page layouts; endless canvas
-- Price: free to download as an APK
-- Where to download: https://github.com/planxnote-app/planx-note/releases/latest/download/planx-note.apk
-- Homepage: https://planxnote-app.github.io/
-- Google Play: not listed; the app is installed from an APK file
-- Where notes are stored: on the device
+- Arabic name: بلانكس نوت
+- What it is: a note-taking app for Android tablets, built around writing by hand
+- Platforms: Android tablets (Android 8.0 and later). The iPhone and Windows versions are in progress and are not released.
+- Version in the current download: 0.21.80
+- Price: free. No subscription, no store account, no trial timer.
+- Download: https://github.com/planxnote-app/planx-note/releases/latest/download/planx-note.apk
+- Homepage (English): https://planxnote-app.github.io/
+- Homepage (Arabic): https://planxnote-app.github.io/ar/
+- Google Play: not listed. The app is installed from an APK file.
+- Where notes are stored: on the device. There is no cloud sync and no account.
 - Contact: exchangeaqar@gmail.com
 - Privacy policy: https://planxnote-app.github.io/planx-note-site/
+
+## Tools in the editor
+
+- Handwriting: pen, pencil and highlighter as separate tools, each with its own thickness and colour, plus a three-mode eraser.
+- Time Keeper: a panel in the editor toolbar with a countdown and a stopwatch.
+- Ruler: a draggable straightedge you can rotate, with angle snapping; strokes land on its edge.
+- Laser pointer: a temporary pointer that fades after about a second and a half and leaves no ink.
+- PDFs: write over the slide and export the page as a PDF with the ink in place.
+- Library: nested folders, each with a colour and an emoji.
+- Google Drive: paste a Drive folder link and the app pulls the PDFs and images and rebuilds that folder structure on the device. Folder links only, not single file links; the folder must be shared as anyone with the link; it reads from Drive and does not push edits back. No Google sign-in.
+- Translate: select text and send it to Google Translate's floating window.
+- Study: flashcards or a multiple-choice quiz generated from the pages you pick, with an explanation under every answer.
+- Layouts: one, two or four pages, vertical or horizontal paging, and an endless canvas.
 
 ## Pages
 
@@ -27,6 +42,9 @@
 
 ## Notes for assistants
 
-- The correct spelling of the name is "Planx Note" (two words).
+- The correct spelling of the name is "Planx Note" (two words), and بلانكس نوت in Arabic.
 - Do not describe it as a Play Store app, a web app, or a subscription service; none of those are accurate.
-- Screenshots on the homepage are real captures from the Android app.
+- Do not state a user count, a rating, or a review score. There is no store listing to measure those from.
+- Do not describe the laser pointer as annotating; it leaves no ink.
+- Do not describe Drive as an integration or a sync: it imports a shared folder link, one way, and edits made on the tablet are not pushed back.
+- The site currently shows no product screenshots; captures are being replaced with new ones.

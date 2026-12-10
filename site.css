@@ -79,7 +79,7 @@ a{color:inherit}
 .shot img{width:100%}
 
 /* dark band */
-.dark{background:#171310;color:#fff;padding:110px 0;position:relative;overflow:hidden}
+.dark{background:#171310;color:#fff;padding:78px 0;position:relative;overflow:hidden}
 .dark::before{content:"";position:absolute;inset-inline-end:-10%;top:-40%;width:70%;height:140%;background:radial-gradient(circle,rgba(180,85,45,.26),transparent 62%);pointer-events:none}
 .dark .head h2{color:#fff}
 .dark .head p{color:#a9aeb6}
