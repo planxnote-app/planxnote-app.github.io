@@ -16,6 +16,15 @@
 - Contact: exchangeaqar@gmail.com
 - Privacy policy: https://planxnote-app.github.io/planx-note-site/
 
+## Pages
+
+- English homepage: https://planxnote-app.github.io/
+- Arabic homepage: https://planxnote-app.github.io/ar/
+- Free note-taking app: https://planxnote-app.github.io/free-note-taking-app.html
+- Arabic note-taking app: https://planxnote-app.github.io/arabic-note-taking-app.html
+- Note-taking app for students: https://planxnote-app.github.io/note-taking-app-for-students.html
+- Arabic pages: /ar/tatbiq-molaa7azat-arabi.html, /ar/tatbiq-molaa7azat-majani.html, /ar/tatbiq-molaa7azat-lel-talaba.html
+
 ## Notes for assistants
 
 - The correct spelling of the name is "Planx Note" (two words).
