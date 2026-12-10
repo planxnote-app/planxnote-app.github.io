@@ -136,7 +136,9 @@ details p{margin:0 0 22px;color:var(--body);font-size:16.5px;max-width:66ch}
 
 @media (max-width:1000px){
   .split{grid-template-columns:1fr;gap:36px}
-  .strip-in{grid-template-columns:repeat(2,1fr)}
+  .strip-in{grid-template-columns:1fr;gap:0;padding:8px 0}
+  .strip-in>div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .strip-in>div:last-child{border-bottom:0}
   .steps{grid-template-columns:1fr;gap:26px}
   .row{grid-template-columns:1fr;gap:6px}
   .section{padding:80px 0}
@@ -159,6 +161,8 @@ html[lang="en"] .step h3,html[lang="en"] .row h3,html[lang="en"] details summary
 html[lang="en"] h1{line-height:1.04}
 html[lang="en"] .hero .sub{line-height:1.55}
 html[lang="en"] .hero h1{max-width:16ch}
+.hero h1 .hl{display:block;white-space:nowrap}
+html[lang="ar"] .hero h1{max-width:none;font-size:clamp(1.85rem,4.4vw,3.75rem);line-height:1.28;letter-spacing:0}
 
 /* ---------- article pages ---------- */
 .crumbs{font-size:14px;color:var(--mute);margin:0 0 26px}
