@@ -7,7 +7,7 @@
 - Name: Planx Note
 - What it is: a note-taking app for Android tablets, built around writing by hand
 - Platforms: Android tablets (Android 8.0 and later). The iPhone and Windows versions are in progress and are not released.
-- Version in the current download: 0.21.80
+- Version in the current download: 0.21.83
 - Price: free. No subscription, no store account, no trial timer.
 - Download: https://github.com/planxnote-app/planx-note/releases/latest/download/planx-note.apk
 - Homepage (English): https://planxnote-app.github.io/
