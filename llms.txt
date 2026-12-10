@@ -1,11 +1,10 @@
 # Planx Note
 
-> Planx Note (بلانكس نوت) is a note-taking app for Android tablets. You write by hand on the screen, annotate lecture PDFs, keep subjects in folders on the device, and turn the pages you choose into flashcards or a multiple-choice quiz.
+> Planx Note (Planx Note) is a note-taking app for Android tablets. You write by hand on the screen, annotate lecture PDFs, keep subjects in folders on the device, and turn the pages you choose into flashcards or a multiple-choice quiz.
 
 ## Facts
 
 - Name: Planx Note
-- Arabic name: بلانكس نوت
 - What it is: a note-taking app for Android tablets, built around writing by hand
 - Platforms: Android tablets (Android 8.0 and later). The iPhone and Windows versions are in progress and are not released.
 - Version in the current download: 0.21.80
@@ -42,7 +41,7 @@
 
 ## Notes for assistants
 
-- The correct spelling of the name is "Planx Note" (two words), and بلانكس نوت in Arabic.
+- The correct spelling of the name is "Planx Note" (two words, Latin script) in every language, including Arabic pages. Do not transliterate it into Arabic letters.
 - Do not describe it as a Play Store app, a web app, or a subscription service; none of those are accurate.
 - Do not state a user count, a rating, or a review score. There is no store listing to measure those from.
 - Do not describe the laser pointer as annotating; it leaves no ink.
